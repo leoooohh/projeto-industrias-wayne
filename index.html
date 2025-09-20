@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indústrias Wayne - Painel de Segurança</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Logo e título -->
+    <header>
+        <div class="logo">W</div>
+    </header>
+    <h1>Indústrias Wayne - Sistema de Controle</h1>
+
+    <!-- Mensagens -->
+    <div id="message-box"></div>
+
+    <!-- Login -->
+    <div id="login-container">
+        <h2>Login</h2>
+        <!-- Campos com autocomplete configurado -->
+        <input type="text" id="username" placeholder="Usuário" autocomplete="username">
+        <input type="password" id="password" placeholder="Senha" autocomplete="current-password">
+        <!-- ✅ botão não gera reload -->
+        <button type="button" onclick="login()">Entrar</button>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dashboard" style="display: none;">
+        <p id="user-info"></p>
+        <!-- ✅ botão não gera reload -->
+        <button type="button" onclick="logout()">Sair</button>
+
+        <!-- Cards -->
+        <div class="cards">
+            <div class="card">Total de Recursos: <span id="total-resources">0</span></div>
+            <div class="card">Usuários Ativos: <span id="active-users">0</span></div>
+            <div class="card">Alertas de Segurança: <span id="security-alerts">0</span></div>
+        </div>
+
+        <!-- Gráfico -->
+        <canvas id="resourceChart" width="400" height="200"></canvas>
+
+        <!-- Atividades -->
+        <h3>Atividades Recentes</h3>
+        <ul id="activity-log"></ul>
+
+        <!-- Painel de administração -->
+        <div id="admin-panel" style="display: none;">
+            <h3>Gerenciar Recursos</h3>
+            <input type="text" id="resource-name" placeholder="Nome do recurso">
+            <input type="text" id="resource-type" placeholder="Tipo do recurso">
+            <!-- ✅ botão não gera reload -->
+            <button type="button" onclick="addResource()">Adicionar</button>
+            <ul id="resource-list"></ul>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

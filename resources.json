@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "name": "Batmóvel",
+    "type": "veículo"
+  },
+  {
+    "id": 2,
+    "name": "Batsinal",
+    "type": "dispositivo"
+  }
+]
